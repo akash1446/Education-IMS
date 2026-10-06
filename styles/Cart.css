@@ -1,0 +1,458 @@
+/* =========================
+   CART PAGE
+========================= */
+
+.cart-page {
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.cart-hero {
+  padding: 65px 20px;
+  text-align: center;
+  color: white;
+  background: linear-gradient(135deg, #172554, #2563eb, #06b6d4);
+}
+
+.cart-hero span {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.15);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.cart-hero h1 {
+  font-size: 45px;
+  margin: 18px 0 10px;
+}
+
+.cart-hero p {
+  margin: 0;
+  font-size: 18px;
+  color: #e0f2fe;
+}
+
+/* =========================
+   CART CONTAINER
+========================= */
+
+.cart-container {
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 0 25px;
+
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 30px;
+}
+
+/* =========================
+   CART ITEMS
+========================= */
+
+.cart-items {
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.cart-items > h2 {
+  margin: 0 0 25px;
+  color: #172554;
+  font-size: 24px;
+}
+
+.cart-list {
+  width: 100%;
+}
+
+/* =========================
+   CART ITEM
+========================= */
+
+.cart-item {
+  display: flex;
+  align-items: center;
+
+  gap: 20px;
+
+  padding: 20px 0;
+
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.cart-item:last-child {
+  border-bottom: none;
+}
+
+/* Course Icon */
+
+.cart-item .course-icon {
+  flex-shrink: 0;
+
+  width: 70px;
+  height: 70px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  background: #eef4ff;
+
+  font-size: 32px;
+}
+
+/* Course Details */
+
+.course-details {
+  flex: 1;
+}
+
+.course-details h3 {
+  margin: 0 0 8px;
+
+  color: #172554;
+
+  font-size: 18px;
+}
+
+.course-details p {
+  margin: 5px 0;
+
+  color: #64748b;
+
+  font-size: 14px;
+}
+
+.course-details strong {
+  color: #2563eb;
+}
+
+.course-details h4 {
+  margin: 8px 0 0;
+
+  color: #2563eb;
+
+  font-size: 19px;
+}
+
+/* =========================
+   REMOVE BUTTON
+========================= */
+
+.remove-btn {
+  flex-shrink: 0;
+
+  border: none;
+
+  background: #fee2e2;
+
+  color: #dc2626;
+
+  padding: 9px 14px;
+
+  border-radius: 7px;
+
+  cursor: pointer;
+
+  font-weight: 600;
+
+  transition: 0.3s;
+}
+
+.remove-btn:hover {
+  background: #fecaca;
+
+  transform: translateY(-2px);
+}
+
+/* =========================
+   ORDER SUMMARY
+========================= */
+
+.cart-summary {
+  height: fit-content;
+
+  background: white;
+
+  padding: 30px;
+
+  border-radius: 18px;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.cart-summary h2 {
+  margin: 0 0 25px;
+
+  color: #172554;
+
+  font-size: 24px;
+}
+
+.summary-row,
+.total-row {
+  display: flex;
+
+  justify-content: space-between;
+
+  margin: 18px 0;
+}
+
+.summary-row {
+  color: #64748b;
+}
+
+.total-row {
+  font-size: 21px;
+
+  font-weight: bold;
+
+  color: #172554;
+}
+
+.cart-summary hr {
+  border: none;
+
+  border-top: 1px solid #e2e8f0;
+
+  margin: 20px 0;
+}
+
+/* =========================
+   CHECKOUT BUTTON
+========================= */
+
+.checkout-btn {
+  width: 100%;
+
+  padding: 14px;
+
+  margin-top: 15px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: #2563eb;
+
+  color: white;
+
+  font-size: 16px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.checkout-btn:hover {
+  background: #1d4ed8;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 7px 18px rgba(37, 99, 235, 0.25);
+}
+
+/* =========================
+   CLEAR CART
+========================= */
+
+.clear-cart-btn {
+  width: 100%;
+
+  padding: 12px;
+
+  margin-top: 12px;
+
+  border: 1px solid #fecaca;
+
+  border-radius: 8px;
+
+  background: #fff1f2;
+
+  color: #dc2626;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.clear-cart-btn:hover {
+  background: #fee2e2;
+}
+
+/* =========================
+   CONTINUE SHOPPING
+========================= */
+
+.continue-shopping {
+  display: block;
+
+  margin-top: 18px;
+
+  text-align: center;
+
+  color: #2563eb;
+
+  text-decoration: none;
+
+  font-size: 14px;
+
+  font-weight: 600;
+}
+
+.continue-shopping:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   EMPTY CART
+========================= */
+
+.empty-cart {
+  text-align: center;
+
+  padding: 50px 20px;
+}
+
+.empty-cart-icon {
+  font-size: 60px;
+
+  margin-bottom: 15px;
+}
+
+.empty-cart h2 {
+  margin: 10px 0;
+
+  color: #172554;
+}
+
+.empty-cart p {
+  margin-bottom: 20px;
+
+  color: #64748b;
+}
+
+/* =========================
+   EXPLORE COURSES BUTTON
+========================= */
+
+.explore-btn {
+  display: inline-block;
+
+  margin-top: 15px;
+
+  padding: 12px 25px;
+
+  border-radius: 8px;
+
+  background: #2563eb;
+
+  color: white;
+
+  text-decoration: none;
+
+  font-weight: 600;
+
+  transition: 0.3s;
+}
+
+.explore-btn:hover {
+  background: #1d4ed8;
+
+  transform: translateY(-2px);
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+  .cart-container {
+    grid-template-columns: 1fr;
+
+    margin: 30px auto;
+  }
+
+  .cart-hero {
+    padding: 55px 20px;
+  }
+
+  .cart-hero h1 {
+    font-size: 35px;
+  }
+
+  .cart-hero p {
+    font-size: 16px;
+  }
+
+  .cart-item {
+    align-items: flex-start;
+
+    flex-wrap: wrap;
+  }
+
+  .cart-item .course-details {
+    min-width: 200px;
+  }
+
+  .remove-btn {
+    margin-left: 90px;
+  }
+
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 480px) {
+
+  .cart-container {
+    padding: 0 15px;
+  }
+
+  .cart-items,
+  .cart-summary {
+    padding: 20px;
+  }
+
+  .cart-item {
+    gap: 12px;
+  }
+
+  .cart-item .course-icon {
+    width: 55px;
+    height: 55px;
+
+    font-size: 26px;
+  }
+
+  .course-details h3 {
+    font-size: 16px;
+  }
+
+  .remove-btn {
+    width: 100%;
+
+    margin-left: 0;
+  }
+
+}
