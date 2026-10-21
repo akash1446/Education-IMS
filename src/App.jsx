@@ -10,6 +10,8 @@ import Contact from "./pages/Contact";
 import Cart from "./pages/Cart";
 import Education from "./pages/Education";
 import Courses from "./pages/Courses";
+import Login from "./pages/Login";
+import Register from "./pages/Register";
 
 import "./App.css";
 
@@ -31,6 +33,10 @@ function App() {
         <Route path="/courses" element={<Courses />} />
 
         <Route path="/cart" element={<Cart />} />
+
+        <Route path="/login" element={<Login />} />
+
+        <Route path="/register" element={<Register />} />
 
       </Routes>
 

@@ -1,0 +1,10 @@
+com\example\educationims\entity\Contact.class
+com\example\educationims\config\PasswordConfig.class
+com\example\educationims\controller\AuthController$LoginRequest.class
+com\example\educationims\controller\AuthController$RegisterResponse.class
+com\example\educationims\controller\ContactController.class
+com\example\educationims\controller\AuthController$RegisterRequest.class
+com\example\educationims\entity\ImsUser.class
+com\example\educationims\controller\AuthController.class
+com\example\educationims\EducationImsApplication.class
+com\example\educationims\repository\ImsUserRepository.class
